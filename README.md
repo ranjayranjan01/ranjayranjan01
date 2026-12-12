@@ -1,16 +1,106 @@
-## Hi there 👋
+---
+<div align="center">
 
-<!--
-**ranjayranjan01/ranjayranjan01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 💻 `Ranjay Yadav` `urf` `Yadav Jii 🦚`
 
-Here are some ideas to get you started:
+### `> whoami` → **Vibe Coder | Developer | Creator | Hacker at Heart**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Vibe+Coder+%7C+Developer+%7C+Creator+%7C+Hacker;Building+on+the+web%2C+for+free.;Telegram+Bots+%7C+Web+Apps+%7C+AI+Agents;Code.+Ship.+Repeat.+%F0%9F%9A%80)](https://git.io/typing-svg)
+
+![Profile Views](https://komarev.com/ghpvc/?username=ranjayranjan01&color=00ff41&style=flat-square&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/ranjayranjan01?color=00ff41&style=flat-square&logo=github)
+![Repos](https://img.shields.io/badge/Repos-18-00ff41?style=flat-square&logo=github)
+
+</div>
+
+---
+
+```bash
+$ whoami
+> Ranjay Yadav — aka Yadav Jii 🦚
+$ cat about.txt
+> Vibe coder, developer & creator from India 🇮🇳
+> I build real products: chat apps, Telegram music bots,
+> AI voice agents, live TV apps & coaching platforms.
+> 0 budget. 100% self-taught. Shipped, not just started.
+$ uptime
+> Coding daily — learning by building, breaking & fixing.
+```
+
+---
+
+## 🛠️ `Tech Stack`
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+## 🚀 `Featured Projects`
+
+| Project | What it is | Live |
+|---|---|---|
+| **Blessed Era** | WhatsApp + Telegram style chat web app — Google login, unique usernames, admin panel | [blessed-era.vercel.app](https://blessed-era.vercel.app) |
+| **Blessed AI Studio** | Real AI chat app — DeepSeek powered, server-side API, Hindi + English | [blessed-ai-studio.vercel.app](https://blessed-ai-studio.vercel.app) |
+| **Blessed Music Bot** | Telegram music bot — 180+ commands, voice-chat streaming, force-subscribe, admin tools | [Telegram Bot](https://t.me/BlessedMusiicBot) |
+| **My Girlfriend** | Virtual girlfriend chat website — custom profile, themes, Hinglish replies | [my-girlfriend-murex.vercel.app](https://my-girlfriend-murex.vercel.app) |
+| **Blessed TV** | Live TV streaming web app — 800+ India channels | — |
+| **Verma Coaching Classes** | Coaching institute platform — fees, receipts, attendance, roles | [vermacoachingclasses.vercel.app](https://vermacoachingclasses.vercel.app) |
+| **Nishkart** | Mini e-commerce web app with OTP login & live order tracking | [nishkart-seven.vercel.app](https://nishkart-seven.vercel.app) |
+| **Asha — AI Voice Agent** | Free self-hosted AI voice agent — Hindi + English, browser calls | — |
+
+---
+
+## 📊 `GitHub Stats`
+
+<div align="center">
+
+![Ranjay's GitHub stats](https://github-readme-stats.vercel.app/api?username=ranjayranjan01&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ranjayranjan01&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9)
+
+</div>
+
+---
+
+## 🔭 `Currently Building`
+
+- 🎵 **Blessed Music Bot** — making it the best music bot on Telegram
+- 📺 **Blessed TV** — live TV, India-first
+- 🤖 **AI Voice Agent (Asha)** — free, self-hosted, Hindi + English
+- 💬 **Blessed Era** — full chat platform, admin tools & calls
+
+## 🌱 `Learning`
+
+- Advanced JavaScript & backend architecture
+- Real-time systems (WebRTC, WebSockets)
+- AI / LLM integrations
+
+---
+
+## 📫 `Connect With Me`
+
+[![Telegram](https://img.shields.io/badge/Telegram-@ranjayranjan01-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ranjayranjan01)
+[![Instagram](https://img.shields.io/badge/Instagram-@ranjayyadav03-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ranjayyadav03)
+[![Channel](https://img.shields.io/badge/Telegram_Channel-Premium_Hack_Lab-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/premium_hack_lab)
+
+---
+
+<div align="center">
+
+```bash
+$ echo "Code. Ship. Repeat."
+Code. Ship. Repeat.
+```
+
+**© 2026 Ranjay Yadav — Yadav Jii 🦚**
+
+</div>
+---
