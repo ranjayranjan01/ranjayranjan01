@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💻 `Ranjay Yadav` `urf` `Yadav Jii 🦚`
+# 💻 `Ranjay Yadav` `or` `Yadav Jii 🦚`
 
 ### `> whoami` → **Vibe Coder | Developer | Creator | Hacker at Heart**
 
