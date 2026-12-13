@@ -15,17 +15,42 @@
 
 ---
 
-```bash
-$ whoami
-> Ranjay Yadav — aka Yadav Jii 🦚
-$ cat about.txt
-> Self-taught developer from India 🇮🇳
-> I build REAL products on a 0 budget — chat apps, Telegram music bots,
-> AI voice agents, live TV apps & coaching platforms.
-> HTML & Python are my favourite tools — I use them the most.
-> I don't just start projects. I ship them.
-$ uptime
-> Coding daily — learning by building, breaking & fixing.
+```
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@   ranjay@yadav
+@@@@@@@@@@@@@@@@@@@@@@@@@@@%%@%@@@@@@@@@@@@@@@@@@@@@   ─────────────────
+@@@@@@@@@@@@@@@@@@@%%%%%@@@@@%%##%%@@@@@@@@@@@@@@@@@   OS: Android · Windows · Linux
+@@@@@@@@@@@@%###%%%%%%%%@@@@@@@@%%%%%@@@@@@@@@@@@@@@   Host: Yadav Jii's Workshop
+@@@@@@@@@%%######%@@@@@@@@@@@@@@@@@@@%%%@@@@@@@@@@@@   Kernel: Code. Ship. Repeat.
+@@@@@@@@%#*#%@@@%%%@@@%%@@@@@@@@@@@@@@%#%%%@@@@@@@@@   Shell: zsh (Termux) · PowerShell
+@@@@%%%#**#%@@@@%%@@@%%@%%%%@@@@@@@@@@@%#%%%@@@@@@@@   Editor: VS Code
+@@@%%%#%%#%@@@@@@@@@%%%#%%##%%@@@@@@@%@@@@##%@@@@@@@   Languages: HTML · Python · JavaScript
+@@%%**%@@@@@@@@@@@@@@@@@@@%*#%%@@@@@@@@@@@@@#%@@@@@@   Focus: Telegram Bots · Web Apps · AI
+@%##*=%@@@@@@@@@@@@@@@@@@@%%@%%%@@@@@@@@@@@@@##%@@@@   Contact: t.me/ranjayranjan01
+@%##***#%%@@@@@##%%*++*#%@@@@%@%%%@@@@@@@@@%@@#%@@@@            instagram.com/ranjayyadav03
+@%*#@@@@%%%%%%#=:::.   .-=+*%@@@@%@@@@@@@@@@@@%#%@@@
+%%*#@@@@@@@@#*=-.       ..::-=*%@@@@@@@@@@@@@@%#%@@@
+@@#*@@@@@@@@@*-.        ....::-=*#%@@@@@@@@@@@@#%@@@
+%%%#%@@@@@@@*-.         ..:::::--=+#@@@@@@@@@@%%@%@@
+%%@#*%@%@@%-..           ..:::::::-+#%@@@@@@@#%%@@@@
+%@#+*%@@@@+.    :----.     .::....:=*####%@%#%@@@@@@
+%@*+-:*%@@@@*+**###%@@%#*++*=:-.:-+*###**#@#%@@@@@@@
+%@#:.++#@==+#@@@@@@@@@@@@@@#+#%##%@@@@@%#%%%%@@@@@@@
+%%@=.+:##:.  #@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%%@@@@
+%%%%:.:%+:.  *@%@@@@@@@@@@%=+@@@@@@@@@@@@@@@@%%%%@@@
+%%%%* .#=::. .%@@@@@@@@@@*  =%@@@@@@@@@@@@@%%%%%%%@@
+%%%%%*+%+-:.   -*%@@@@@#-   -#@@@@@@@@@@@@%%%@@@%@@@
+%%%%%%%%*-:.     .-+**-     :+%@@@@@@@%%%%%%%%@@%%@@
+%%%%%##%%+-:..  ..:::..=+=:=+#%%##****#%%%%%%%%%%%%@
+%####%#%@%+--:..:..:..:=++#@@@%##*+**#@%%%%%%%%%%%@@
+#######%@@%*=-:::=#%#+**#%##@@%%#**##@%%%%%%%%%%%%%%
+########%@@%#+=--*#+====***%@@@@%##%@@#%%%%%%%%%%%%%
+#######*=%@@%*+=-=-:::-+***#%%%@%%@@@###%%%%%%%%%%%%
+#%%#*+++-=%@@@#*=-:..:=+*##%%%%%@@@#*#####%%%%%%%%%@
+#*++*%%+--=*@@@@%=..  .:--+*#%@@@@@#+++*#%%%%%%%%%%%
++#%@@@=:-::-=#@@@@%*+=+***##%@@@@#@@@%#+***#%%%%%%%%
+@@@@@@#:::::-=+#@@@@@@@@@@@@@@@%##@@@@@@@%#***##%%%@
+@@@@@@@#-::::--=+*#@@@@@@@@@@%%##%@@@@@@@@@@@@%#####
+@@@@@@@@@+::::--==+*#%@@@@@%%%%%%@@@@@@@@@@@@@@@@@@%
 ```
 
 ---
@@ -63,9 +88,7 @@ $ uptime
 
 ## 🧰 `More From My Workshop`
 
-- **PriceTrackerPro** — live price-tracking web app that watches prices for you — [pricetrackerpro.fojadomain.fun](https://pricetrackerpro.fojadomain.fun)
 - **TestYatra** — online exam & test platform for teachers and students
-- **AnneBella** — Telegram bot admin panel with a full API behind it
 - **Diwali Wishes** — interactive Diwali wishing website to share with friends & family
 - **e-Daakhil Filing Guide** — step-by-step guide to filing consumer complaints online
 - **Consumer Court Cases** — track and manage consumer court cases the smart way
