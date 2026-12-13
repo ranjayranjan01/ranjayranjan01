@@ -15,10 +15,8 @@
 
 ---
 
-<table>
-  <tr>
-    <td valign="top"><img src="color_ascii.png" width="340" alt="Ranjay Yadav - colour ASCII portrait"></td>
-    <td valign="top">
+<img align="left" width="340" src="color_ascii.png" alt="Ranjay Yadav - colour ASCII portrait">
+
 <b>ranjay@yadav</b><br>
 &boxh;&boxh;&boxh;&boxh;&boxh;&boxh;&boxh;&boxh;&boxh;&boxh;&boxh;&boxh;&boxh;&boxh;&boxh;&boxh;&boxh;<br>
 <b>OS:</b> Android &middot; Windows &middot; Linux<br>
@@ -30,9 +28,8 @@
 <b>Focus:</b> Telegram Bots &middot; Web Apps &middot; AI<br>
 <b>Contact:</b> t.me/ranjayranjan01<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;instagram.com/ranjayyadav03
-</td>
-  </tr>
-</table>
+
+<br clear="left">
 
 <div align="center"><sub>&#127912; Colour ASCII portrait &mdash; Python + Pillow, 80 &times; 52 characters</sub></div>
 
