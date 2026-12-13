@@ -53,7 +53,6 @@ $ uptime
 | **My Girlfriend** | Virtual girlfriend chat website — custom profile, themes, Hinglish replies | [my-girlfriend-murex.vercel.app](https://my-girlfriend-murex.vercel.app) |
 | **Blessed TV** | Live TV streaming web app — 800+ India channels | — |
 | **Verma Coaching Classes** | Coaching institute platform — fees, receipts, attendance, roles | [vermacoachingclasses.vercel.app](https://vermacoachingclasses.vercel.app) |
-| **Nishkart** | Mini e-commerce web app with OTP login & live order tracking | [nishkart-seven.vercel.app](https://nishkart-seven.vercel.app) |
 | **Asha — AI Voice Agent** | Free self-hosted AI voice agent — Hindi + English, browser calls | — |
 
 ---
